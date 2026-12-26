@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="DAR DAHN — Quincaillerie, peinture, outillage et matériaux. Contactez-nous sur WhatsApp.">
+<meta name="description" content="DAR DAHN — Quincaillerie, peinture, outillage et matériaux.">
 <title>DAR DAHN | Quincaillerie & Peinture</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,6 +49,7 @@ a {
 }
 
 /* HEADER */
+
 header {
   height: 82px;
   display: flex;
@@ -118,6 +119,7 @@ header {
 }
 
 /* HERO */
+
 .hero {
   background: var(--green);
   color: white;
@@ -238,6 +240,7 @@ header {
 }
 
 /* TRUST BAR */
+
 .trust {
   background: var(--cream);
   padding: 22px 0;
@@ -264,7 +267,8 @@ header {
   font-size: 18px;
 }
 
-/* GENERAL SECTIONS */
+/* SECTIONS */
+
 section {
   padding: 86px 0;
 }
@@ -293,6 +297,7 @@ h2 {
 }
 
 /* PRODUCTS */
+
 .products {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -303,7 +308,6 @@ h2 {
   background: white;
   border: 1px solid var(--line);
   padding: 25px;
-  min-height: 215px;
   transition: .25s;
 }
 
@@ -338,7 +342,24 @@ h2 {
   margin: 0 0 17px;
 }
 
-.product a {
+.product-photo {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  display: block;
+  margin: 18px 0;
+  background: white;
+}
+
+.product-price {
+  color: var(--gold);
+  font-size: 23px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.product a.order-link {
+  display: inline-block;
   font-size: 12px;
   color: var(--green2);
   font-weight: 700;
@@ -346,16 +367,18 @@ h2 {
   padding-bottom: 4px;
 }
 
-.product-photo {
-  width: 100%;
-  height: 220px;
-  object-fit: contain;
-  display: block;
-  margin: 0 0 20px;
-  background: white;
+.product-category {
+  display: inline-block;
+  background: var(--cream);
+  color: var(--green2);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 7px 10px;
+  margin-bottom: 12px;
 }
 
 /* ABOUT */
+
 .about {
   background: var(--cream);
 }
@@ -403,6 +426,7 @@ h2 {
 }
 
 /* CONTACT */
+
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -502,6 +526,7 @@ h2 {
 }
 
 /* FOOTER */
+
 footer {
   background: #102b23;
   color: #d5e0d9;
@@ -527,6 +552,7 @@ footer {
 }
 
 /* WHATSAPP */
+
 .whatsapp {
   position: fixed;
   right: 22px;
@@ -548,8 +574,8 @@ footer {
 }
 
 /* ARABIC */
-[dir="rtl"] body,
-[dir="rtl"] {
+
+[dir="rtl"] body {
   font-family: "Cairo", sans-serif;
 }
 
@@ -569,6 +595,7 @@ footer {
 }
 
 /* RESPONSIVE */
+
 @media(max-width:800px) {
   .navlinks {
     display: none;
@@ -657,12 +684,15 @@ footer {
 <body>
 
 <!-- HEADER -->
+
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#home" aria-label="DAR DAHN home">
+
+    <a class="brand" href="#home">
       <img class="brand-logo"
            src="./dar-dahn-logo.webp"
            alt="DAR DAHN original logo">
+
       <span>
         <span class="brand-name">DAR DAHN</span>
         <span class="brand-sub"
@@ -681,16 +711,20 @@ footer {
     </nav>
 
     <button class="lang" id="langBtn" type="button">العربية</button>
+
   </div>
 </header>
 
 <main>
 
 <!-- HERO -->
+
 <section class="hero" id="home">
+
   <div class="wrap hero-inner">
 
     <div>
+
       <div class="eyebrow"
            data-fr="LA QUALITÉ AU SERVICE DE VOS PROJETS"
            data-ar="الجودة في خدمة مشاريعكم">
@@ -708,6 +742,7 @@ footer {
       </p>
 
       <div class="actions">
+
         <a class="btn btn-gold" href="#products"
            data-fr="Découvrir nos produits"
            data-ar="اكتشفوا منتجاتنا">
@@ -721,6 +756,7 @@ footer {
            data-ar="اطلب عبر واتساب">
           Commander sur WhatsApp
         </a>
+
       </div>
     </div>
 
@@ -728,7 +764,7 @@ footer {
       <div class="hero-card">
         <img class="hero-logo"
              src="./dar-dahn-logo.webp"
-             alt="DAR DAHN ADFC Luxury Vision — We Paint Your Dreams">
+             alt="DAR DAHN ADFC Luxury Vision">
       </div>
     </div>
 
@@ -736,8 +772,10 @@ footer {
 </section>
 
 <!-- TRUST BAR -->
+
 <div class="trust">
   <div class="wrap trust-row">
+
     <div class="trust-item">
       <b>✦</b>
       <span data-fr="Sélection pour vos travaux"
@@ -761,14 +799,18 @@ footer {
         Contact simple sur WhatsApp
       </span>
     </div>
+
   </div>
 </div>
 
 <!-- PRODUCTS -->
+
 <section id="products">
+
   <div class="wrap">
 
     <div class="section-head">
+
       <div class="eyebrow"
            data-fr="NOTRE SÉLECTION"
            data-ar="تشكيلتنا">
@@ -784,111 +826,33 @@ footer {
          data-ar="اكتشفوا أهم فئات منتجاتنا. راسلونا عبر واتساب للتأكد من التوفر والاستفسار عن الأسعار.">
         Explorez nos grandes familles de produits. Écrivez-nous sur WhatsApp pour vérifier la disponibilité et demander un prix.
       </p>
+
     </div>
 
     <div class="products">
 
+      <!-- PAINT CATEGORY WITH ANTI-RUST PRODUCT INSIDE -->
+
       <article class="product">
+
         <div class="product-icon">◈</div>
+
         <h3 data-fr="Peintures & revêtements"
             data-ar="الدهانات ومواد التغطية">
           Peintures & revêtements
         </h3>
+
         <p data-fr="Peintures pour murs, finitions et accessoires pour vos projets de décoration."
            data-ar="دهانات الجدران والتشطيبات ولوازم مشاريع التزيين.">
           Peintures pour murs, finitions et accessoires pour vos projets de décoration.
         </p>
-        <a href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20peintures."
-           data-fr="Demander les détails →"
-           data-ar="استفسر عن التفاصيل ←">
-          Demander les détails →
-        </a>
-      </article>
 
-      <article class="product">
-        <div class="product-icon">⚒</div>
-        <h3 data-fr="Visserie & fixation"
-            data-ar="البراغي ومواد التثبيت">
-          Visserie & fixation
-        </h3>
-        <p data-fr="Vis, boulons, chevilles et solutions de fixation pour petits et grands travaux."
-           data-ar="براغي ومسامير تثبيت وحلول متنوعة لمختلف الأعمال.">
-          Vis, boulons, chevilles et solutions de fixation pour petits et grands travaux.
-        </p>
-        <a href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20vis%20et%20fixations."
-           data-fr="Demander les détails →"
-           data-ar="استفسر عن التفاصيل ←">
-          Demander les détails →
-        </a>
-      </article>
+        <div class="product-category"
+             data-fr="NOTRE PRODUIT"
+             data-ar="منتجنا">
+          NOTRE PRODUIT
+        </div>
 
-      <article class="product">
-        <div class="product-icon">⌁</div>
-        <h3 data-fr="Outillage" data-ar="الأدوات">Outillage</h3>
-        <p data-fr="Les outils indispensables pour l’entretien, la réparation et le bricolage."
-           data-ar="الأدوات الأساسية للصيانة والإصلاح والأعمال اليدوية.">
-          Les outils indispensables pour l’entretien, la réparation et le bricolage.
-        </p>
-        <a href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20outils."
-           data-fr="Demander les détails →"
-           data-ar="استفسر عن التفاصيل ←">
-          Demander les détails →
-        </a>
-      </article>
-
-      <article class="product">
-        <div class="product-icon">▤</div>
-        <h3 data-fr="Matériaux & accessoires"
-            data-ar="المواد واللوازم">
-          Matériaux & accessoires
-        </h3>
-        <p data-fr="Des essentiels pratiques pour compléter vos travaux et installations."
-           data-ar="مستلزمات عملية لإتمام أعمالكم وتركيباتكم.">
-          Des essentiels pratiques pour compléter vos travaux et installations.
-        </p>
-        <a href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20accessoires."
-           data-fr="Demander les détails →"
-           data-ar="استفسر عن التفاصيل ←">
-          Demander les détails →
-        </a>
-      </article>
-
-      <article class="product">
-        <div class="product-icon">⌂</div>
-        <h3 data-fr="Équipement maison"
-            data-ar="لوازم المنزل">
-          Équipement maison
-        </h3>
-        <p data-fr="Une sélection d’articles utiles pour l’amélioration et l’entretien de la maison."
-           data-ar="مجموعة من المنتجات المفيدة لتحسين المنزل وصيانته.">
-          Une sélection d’articles utiles pour l’amélioration et l’entretien de la maison.
-        </p>
-        <a href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20articles%20pour%20la%20maison."
-           data-fr="Demander les détails →"
-           data-ar="استفسر عن التفاصيل ←">
-          Demander les détails →
-        </a>
-      </article>
-
-      <article class="product">
-        <div class="product-icon">＋</div>
-        <h3 data-fr="Autres produits"
-            data-ar="منتجات أخرى">
-          Autres produits
-        </h3>
-        <p data-fr="Vous cherchez un article précis ? Contactez-nous, nous vous répondrons."
-           data-ar="هل تبحثون عن منتج معين؟ تواصلوا معنا وسنجيبكم.">
-          Vous cherchez un article précis ? Contactez-nous, nous vous répondrons.
-        </p>
-        <a href="https://wa.me/213556295343"
-           data-fr="Nous contacter →"
-           data-ar="تواصل معنا ←">
-          Nous contacter →
-        </a>
-      </article>
-
-      <!-- ANTI-ROUILLE PRODUCT -->
-      <article class="product">
         <img
           class="product-photo"
           src="./anti-rouille.webp.jpeg"
@@ -906,14 +870,139 @@ footer {
           Protection contre la rouille. Pour grilles et portails.
         </p>
 
-        <h3 style="color:#c7a66a;">2 500 DA</h3>
+        <div class="product-price">2 500 DA</div>
 
-        <a href="https://wa.me/213556295343?text=Bonjour%2C%20je%20voudrais%20commander%20la%20peinture%20Anti-Rouille"
-           target="_blank" rel="noopener"
+        <a class="order-link"
+           href="https://wa.me/213556295343?text=Bonjour%2C%20je%20voudrais%20commander%20la%20peinture%20Anti-Rouille"
+           target="_blank"
+           rel="noopener"
            data-fr="Commander sur WhatsApp →"
            data-ar="اطلب عبر واتساب ←">
           Commander sur WhatsApp →
         </a>
+
+      </article>
+
+      <!-- HARDWARE -->
+
+      <article class="product">
+
+        <div class="product-icon">⚒</div>
+
+        <h3 data-fr="Visserie & fixation"
+            data-ar="البراغي ومواد التثبيت">
+          Visserie & fixation
+        </h3>
+
+        <p data-fr="Vis, boulons, chevilles et solutions de fixation pour petits et grands travaux."
+           data-ar="براغي ومسامير تثبيت وحلول متنوعة لمختلف الأعمال.">
+          Vis, boulons, chevilles et solutions de fixation pour petits et grands travaux.
+        </p>
+
+        <a class="order-link"
+           href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20vis%20et%20fixations."
+           data-fr="Demander les détails →"
+           data-ar="استفسر عن التفاصيل ←">
+          Demander les détails →
+        </a>
+
+      </article>
+
+      <!-- TOOLS -->
+
+      <article class="product">
+
+        <div class="product-icon">⌁</div>
+
+        <h3 data-fr="Outillage" data-ar="الأدوات">Outillage</h3>
+
+        <p data-fr="Les outils indispensables pour l’entretien, la réparation et le bricolage."
+           data-ar="الأدوات الأساسية للصيانة والإصلاح والأعمال اليدوية.">
+          Les outils indispensables pour l’entretien, la réparation et le bricolage.
+        </p>
+
+        <a class="order-link"
+           href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20outils."
+           data-fr="Demander les détails →"
+           data-ar="استفسر عن التفاصيل ←">
+          Demander les détails →
+        </a>
+
+      </article>
+
+      <!-- MATERIALS -->
+
+      <article class="product">
+
+        <div class="product-icon">▤</div>
+
+        <h3 data-fr="Matériaux & accessoires"
+            data-ar="المواد واللوازم">
+          Matériaux & accessoires
+        </h3>
+
+        <p data-fr="Des essentiels pratiques pour compléter vos travaux et installations."
+           data-ar="مستلزمات عملية لإتمام أعمالكم وتركيباتكم.">
+          Des essentiels pratiques pour compléter vos travaux et installations.
+        </p>
+
+        <a class="order-link"
+           href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20accessoires."
+           data-fr="Demander les détails →"
+           data-ar="استفسر عن التفاصيل ←">
+          Demander les détails →
+        </a>
+
+      </article>
+
+      <!-- HOME EQUIPMENT -->
+
+      <article class="product">
+
+        <div class="product-icon">⌂</div>
+
+        <h3 data-fr="Équipement maison"
+            data-ar="لوازم المنزل">
+          Équipement maison
+        </h3>
+
+        <p data-fr="Une sélection d’articles utiles pour l’amélioration et l’entretien de la maison."
+           data-ar="مجموعة من المنتجات المفيدة لتحسين المنزل وصيانته.">
+          Une sélection d’articles utiles pour l’amélioration et l’entretien de la maison.
+        </p>
+
+        <a class="order-link"
+           href="https://wa.me/213556295343?text=Bonjour%20DAR%20DAHN%2C%20je%20cherche%20des%20articles%20pour%20la%20maison."
+           data-fr="Demander les détails →"
+           data-ar="استفسر عن التفاصيل ←">
+          Demander les détails →
+        </a>
+
+      </article>
+
+      <!-- OTHER PRODUCTS -->
+
+      <article class="product">
+
+        <div class="product-icon">＋</div>
+
+        <h3 data-fr="Autres produits"
+            data-ar="منتجات أخرى">
+          Autres produits
+        </h3>
+
+        <p data-fr="Vous cherchez un article précis ? Contactez-nous, nous vous répondrons."
+           data-ar="هل تبحثون عن منتج معين؟ تواصلوا معنا وسنجيبكم.">
+          Vous cherchez un article précis ? Contactez-nous, nous vous répondrons.
+        </p>
+
+        <a class="order-link"
+           href="https://wa.me/213556295343"
+           data-fr="Nous contacter →"
+           data-ar="تواصل معنا ←">
+          Nous contacter →
+        </a>
+
       </article>
 
     </div>
@@ -921,7 +1010,9 @@ footer {
 </section>
 
 <!-- ABOUT -->
+
 <section class="about" id="about">
+
   <div class="wrap about-grid">
 
     <div class="about-visual">
@@ -931,6 +1022,7 @@ footer {
     </div>
 
     <div class="about-copy">
+
       <div class="eyebrow"
            data-fr="À PROPOS DE NOUS"
            data-ar="من نحن">
@@ -954,16 +1046,20 @@ footer {
          data-ar="تواصلوا معنا">
         Parler avec notre équipe
       </a>
+
     </div>
 
   </div>
 </section>
 
 <!-- CONTACT -->
+
 <section id="contact">
+
   <div class="wrap">
 
     <div class="section-head">
+
       <div class="eyebrow"
            data-fr="RENDEZ-NOUS VISITE"
            data-ar="زورونا">
@@ -979,11 +1075,13 @@ footer {
          data-ar="لديكم سؤال حول أحد المنتجات؟ تواصلوا معنا أو تفضلوا بزيارتنا.">
         Une question sur un produit ? Contactez-nous ou passez nous voir.
       </p>
+
     </div>
 
     <div class="contact-grid">
 
       <div class="contact-card">
+
         <h3 data-fr="Parlons de votre projet"
             data-ar="لنتحدث عن مشروعكم">
           Parlons de votre projet
@@ -1025,9 +1123,11 @@ footer {
            data-ar="أرسل رسالة عبر واتساب">
           Envoyer un message WhatsApp
         </a>
+
       </div>
 
       <div class="map-panel">
+
         <h3 data-fr="Nous trouver"
             data-ar="اعثروا علينا">
           Nous trouver
@@ -1048,6 +1148,7 @@ footer {
            data-ar="افتح في خرائط Google ↗">
           Ouvrir dans Google Maps ↗
         </a>
+
       </div>
 
     </div>
@@ -1057,10 +1158,13 @@ footer {
 </main>
 
 <!-- FOOTER -->
+
 <footer>
+
   <div class="wrap foot">
 
     <div class="brand">
+
       <img class="brand-logo"
            src="./dar-dahn-logo.webp"
            alt="DAR DAHN original logo">
@@ -1072,6 +1176,7 @@ footer {
           Quincaillerie & peinture
         </p>
       </span>
+
     </div>
 
     <p>
@@ -1083,15 +1188,20 @@ footer {
     </p>
 
   </div>
+
 </footer>
 
 <!-- WHATSAPP BUTTON -->
+
 <a class="whatsapp"
    href="https://wa.me/213556295343"
-   target="_blank" rel="noopener"
+   target="_blank"
+   rel="noopener"
    aria-label="WhatsApp">
   ◉
 </a>
+
+<!-- LANGUAGE SCRIPT -->
 
 <script>
 let currentLang = "fr";
@@ -1115,7 +1225,8 @@ langBtn.addEventListener("click", () => {
   setLang(currentLang === "fr" ? "ar" : "fr");
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 </script>
 
 </body>
