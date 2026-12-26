@@ -193,6 +193,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 25px;
+      align-items: start;
     }
 
     .product {
@@ -226,12 +227,33 @@
       font-size: 14px;
     }
 
-    .product-category {
+    .show-products {
+      width: 100%;
+      margin-top: 20px;
+      padding: 14px;
+      background: var(--green);
       color: var(--gold);
-      font-size: 12px;
+      border: 1px solid var(--gold);
+      border-radius: 6px;
+      font-size: 15px;
       font-weight: bold;
-      letter-spacing: 2px;
-      margin-top: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .show-products:hover {
+      background: var(--gold);
+      color: var(--green);
+    }
+
+    .paint-products {
+      display: none;
+      margin-top: 15px;
+    }
+
+    .paint-products.active {
+      display: block;
+      animation: appear 0.4s ease;
     }
 
     .product-item {
@@ -530,7 +552,7 @@
 
       <div class="products">
 
-        <!-- PEINTURES ET REVETEMENTS -->
+        <!-- PEINTURES & REVETEMENTS -->
         <article class="product">
           <div class="product-icon">◈</div>
 
@@ -539,101 +561,107 @@
             Peintures & revêtements
           </h3>
 
-          <p data-fr="Peintures pour murs, finitions et accessoires pour vos projets de décoration."
-             data-ar="دهانات الجدران والتشطيبات ولوازم مشاريع التزيين.">
-            Peintures pour murs, finitions et accessoires pour vos projets de décoration.
+          <p data-fr="Découvrez nos peintures et revêtements."
+             data-ar="اكتشفوا الدهانات ومواد التغطية لدينا.">
+            Découvrez nos peintures et revêtements.
           </p>
 
-          <div class="product-category"
-               data-fr="NOS PRODUITS"
-               data-ar="منتجاتنا">
-            NOS PRODUITS
-          </div>
+          <button class="show-products"
+                  onclick="togglePaintProducts()"
+                  id="paintButton"
+                  data-fr="Voir les produits ▼"
+                  data-ar="عرض المنتجات ▼">
+            Voir les produits ▼
+          </button>
 
-          <!-- ANTI-ROUILLE -->
-          <div class="product-item">
-            <img class="product-photo"
-                 src="./anti-rouille.webp.jpeg"
-                 alt="DAR DAHN Peinture Anti-Rouille"
-                 loading="eager">
+          <div id="paintProducts" class="paint-products">
 
-            <h3 data-fr="Peinture Anti-Rouille"
-                data-ar="طلاء مضاد للصدأ">
-              Peinture Anti-Rouille
-            </h3>
+            <!-- ANTI-ROUILLE -->
+            <div class="product-item">
+              <img class="product-photo"
+                   src="./anti-rouille.webp.jpeg"
+                   alt="DAR DAHN Peinture Anti-Rouille"
+                   loading="eager">
 
-            <p data-fr="Protection contre la rouille. Pour grilles et portails."
-               data-ar="حماية من الصدأ. للشبابيك والبوابات.">
-              Protection contre la rouille. Pour grilles et portails.
-            </p>
+              <h3 data-fr="Peinture Anti-Rouille"
+                  data-ar="طلاء مضاد للصدأ">
+                Peinture Anti-Rouille
+              </h3>
 
-            <div class="product-price">2 500 DA</div>
+              <p data-fr="Protection contre la rouille. Pour grilles et portails."
+                 data-ar="حماية من الصدأ. للشبابيك والبوابات.">
+                Protection contre la rouille. Pour grilles et portails.
+              </p>
 
-            <a class="order-link"
-               href="https://wa.me/213556295343?text=Bonjour%2C%20je%20voudrais%20commander%20la%20peinture%20Anti-Rouille"
-               target="_blank" rel="noopener"
-               data-fr="Commander sur WhatsApp →"
-               data-ar="اطلب عبر واتساب ←">
-              Commander sur WhatsApp →
-            </a>
-          </div>
+              <div class="product-price">2 500 DA</div>
 
-          <!-- PEINTURE SATINEE -->
-          <div class="product-item">
-            <div class="photo-placeholder"
-                 data-fr="Photo à ajouter"
-                 data-ar="الصورة ستضاف لاحقاً">
-              Photo à ajouter
+              <a class="order-link"
+                 href="https://wa.me/213556295343?text=Bonjour%2C%20je%20voudrais%20commander%20la%20peinture%20Anti-Rouille"
+                 target="_blank" rel="noopener"
+                 data-fr="Commander sur WhatsApp →"
+                 data-ar="اطلب عبر واتساب ←">
+                Commander sur WhatsApp →
+              </a>
             </div>
 
-            <h3 data-fr="Peinture Satinée"
-                data-ar="طلاء ساتيني">
-              Peinture Satinée
-            </h3>
+            <!-- PEINTURE SATINEE -->
+            <div class="product-item">
+              <div class="photo-placeholder"
+                   data-fr="Photo à ajouter"
+                   data-ar="الصورة ستضاف لاحقاً">
+                Photo à ajouter
+              </div>
 
-            <p data-fr="Peinture satinée pour vos murs et vos projets de décoration."
-               data-ar="طلاء ساتيني للجدران ومشاريع الديكور.">
-              Peinture satinée pour vos murs et vos projets de décoration.
-            </p>
+              <h3 data-fr="Peinture Satinée"
+                  data-ar="طلاء ساتيني">
+                Peinture Satinée
+              </h3>
 
-            <div class="product-price">1 700 DA</div>
+              <p data-fr="Peinture satinée pour vos murs et vos projets de décoration."
+                 data-ar="طلاء ساتيني للجدران ومشاريع الديكور.">
+                Peinture satinée pour vos murs et vos projets de décoration.
+              </p>
 
-            <a class="order-link"
-               href="https://wa.me/213556295343?text=Bonjour%2C%20je%20voudrais%20commander%20la%20Peinture%20Satin%C3%A9e"
-               target="_blank" rel="noopener"
-               data-fr="Commander sur WhatsApp →"
-               data-ar="اطلب عبر واتساب ←">
-              Commander sur WhatsApp →
-            </a>
-          </div>
+              <div class="product-price">1 700 DA</div>
 
-          <!-- PEINTURE VINYLE -->
-          <div class="product-item">
-            <div class="photo-placeholder"
-                 data-fr="Photo à ajouter"
-                 data-ar="الصورة ستضاف لاحقاً">
-              Photo à ajouter
+              <a class="order-link"
+                 href="https://wa.me/213556295343?text=Bonjour%2C%20je%20voudrais%20commander%20la%20Peinture%20Satin%C3%A9e"
+                 target="_blank" rel="noopener"
+                 data-fr="Commander sur WhatsApp →"
+                 data-ar="اطلب عبر واتساب ←">
+                Commander sur WhatsApp →
+              </a>
             </div>
 
-            <h3 data-fr="Peinture Vinyle"
-                data-ar="طلاء فينيل">
-              Peinture Vinyle
-            </h3>
+            <!-- PEINTURE VINYLE -->
+            <div class="product-item">
+              <div class="photo-placeholder"
+                   data-fr="Photo à ajouter"
+                   data-ar="الصورة ستضاف لاحقاً">
+                Photo à ajouter
+              </div>
 
-            <p data-fr="Peinture vinyle pour vos travaux de peinture intérieure."
-               data-ar="طلاء فينيل لأعمال الطلاء الداخلي.">
-              Peinture vinyle pour vos travaux de peinture intérieure.
-            </p>
+              <h3 data-fr="Peinture Vinyle"
+                  data-ar="طلاء فينيل">
+                Peinture Vinyle
+              </h3>
 
-            <div class="product-price">2 200 DA</div>
+              <p data-fr="Peinture vinyle pour vos travaux de peinture intérieure."
+                 data-ar="طلاء فينيل لأعمال الطلاء الداخلي.">
+                Peinture vinyle pour vos travaux de peinture intérieure.
+              </p>
 
-            <a class="order-link"
-               href="https://wa.me/213556295343?text=Bonjour%2C%20je%20voudrais%20commander%20la%20Peinture%20Vinyle"
-               target="_blank" rel="noopener"
-               data-fr="Commander sur WhatsApp →"
-               data-ar="اطلب عبر واتساب ←">
-              Commander sur WhatsApp →
-            </a>
+              <div class="product-price">2 200 DA</div>
+
+              <a class="order-link"
+                 href="https://wa.me/213556295343?text=Bonjour%2C%20je%20voudrais%20commander%20la%20Peinture%20Vinyle"
+                 target="_blank" rel="noopener"
+                 data-fr="Commander sur WhatsApp →"
+                 data-ar="اطلب عبر واتساب ←">
+                Commander sur WhatsApp →
+              </a>
+            </div>
+
           </div>
         </article>
 
@@ -688,7 +716,7 @@
           </p>
         </article>
 
-        <!-- AUTRES -->
+        <!-- AUTRES PRODUITS -->
         <article class="product">
           <div class="product-icon">✦</div>
           <h3 data-fr="Autres produits" data-ar="منتجات أخرى">
@@ -772,10 +800,7 @@
 
         <div class="contact-card">
           <h3 data-fr="Adresse" data-ar="العنوان">Adresse</h3>
-          <p data-fr="حي الهضاب بالقرب من مسجد الفلاح"
-             data-ar="حي الهضاب بالقرب من مسجد الفلاح">
-            حي الهضاب بالقرب من مسجد الفلاح
-          </p>
+          <p>حي الهضاب بالقرب من مسجد الفلاح</p>
         </div>
 
         <div class="contact-card">
@@ -833,6 +858,26 @@
 
 <script>
   let currentLanguage = "fr";
+  let paintProductsOpen = false;
+
+  function togglePaintProducts() {
+    const products = document.getElementById("paintProducts");
+    const button = document.getElementById("paintButton");
+
+    paintProductsOpen = !paintProductsOpen;
+
+    products.classList.toggle("active", paintProductsOpen);
+
+    if (currentLanguage === "fr") {
+      button.textContent = paintProductsOpen
+        ? "Fermer les produits ▲"
+        : "Voir les produits ▼";
+    } else {
+      button.textContent = paintProductsOpen
+        ? "إغلاق المنتجات ▲"
+        : "عرض المنتجات ▼";
+    }
+  }
 
   function toggleLanguage() {
     currentLanguage = currentLanguage === "fr" ? "ar" : "fr";
@@ -855,6 +900,18 @@
 
     button.textContent =
       currentLanguage === "fr" ? "العربية" : "Français";
+
+    const paintButton = document.getElementById("paintButton");
+
+    if (currentLanguage === "fr") {
+      paintButton.textContent = paintProductsOpen
+        ? "Fermer les produits ▲"
+        : "Voir les produits ▼";
+    } else {
+      paintButton.textContent = paintProductsOpen
+        ? "إغلاق المنتجات ▲"
+        : "عرض المنتجات ▼";
+    }
   }
 
   document.getElementById("year").textContent =
